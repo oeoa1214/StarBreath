@@ -1,4 +1,4 @@
-# 알고리즘의 호흡 (AlgorithmBreath)
+# 별의 호흡 (AlgorithmBreath)
 
 C언어 알고리즘 구현 기록
 

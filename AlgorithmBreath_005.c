@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-// 알고리즘의 호흡 제5형: 연결 리스트 삭제
+// 별의 호흡 제5형: 연결 리스트 삭제
 // 더미 헤드를 사용하는 단일 연결 리스트
 
 typedef struct Node {

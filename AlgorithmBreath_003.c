@@ -1,6 +1,6 @@
 #include<stdio.h>
 #include<stdlib.h>
-//알고리즘의 호흡 제3형: 연결 리스트 추가
+//별의 호흡 제3형: 연결 리스트 추가
 typedef struct Node {
 
     int data;

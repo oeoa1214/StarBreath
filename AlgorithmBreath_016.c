@@ -1,6 +1,6 @@
 #include <stdlib.h>
 
-// 알고리즘의 호흡 제16형: 연결 리스트 기반 스택
+// 별의 호흡 제16형: 연결 리스트 기반 스택
 // 더미 헤드 없이 top이 마지막에 삽입한 노드를 가리킨다.
 // 제2형 노드 생성을 활용한다 (Node_Create의 별도 구현 필요).
 // 호출: top = Stack_Push(top, data); top = Stack_Pop(top);

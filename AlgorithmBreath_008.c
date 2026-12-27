@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-// 알고리즘의 호흡 제8형: 원형 연결 리스트의 효율적 삽입
+// 별의 호흡 제8형: 원형 연결 리스트의 효율적 삽입
 // 자료구조 강의 프로젝트(4.1), Circular_List2 응용
 // head는 마지막 노드를 가리킨다. Node_Create()는 제2형을 활용한다.
 

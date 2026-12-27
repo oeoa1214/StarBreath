@@ -1,4 +1,4 @@
-//알고리즘 호흡 제1형: 선형순회 조건부 누적
+//별의 호흡 제1형: 선형순회 조건부 누적
 #include<stdio.h>
 int main() {
     int evensum = 0;
