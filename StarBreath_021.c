@@ -7,7 +7,7 @@ typedef struct Position {
     int x;
     int y;
 } Position;
-// 벽: 0 길: 1 출구: 2
+//🌠 벽: 0 길: 1 출구: 2
 int arr[4][4] = {
     {0, 1, 0, 0},
     {1, 1, 1, 1},
@@ -26,7 +26,7 @@ int isEmpty(void)
     return top == -1;
 }
 
-// push는 ++top 전위
+//🌠 push는 ++top 전위
 void push(int x, int y)
 {
     ++top;
@@ -34,13 +34,13 @@ void push(int x, int y)
     stack[top].y = y;
 }
 
-// pop은top-- 후위
+//🌠 pop은top-- 후위
 Position pop(void)
 {
     return stack[top--];
 }
 
-// push에 조건을 추가한 함수
+//⭐ push에 조건을 추가한 함수
 void tryPush(int x, int y)
 {
     if (x < 0 || x >= 4 || y < 0 || y >= 4)
