@@ -28,6 +28,7 @@ C언어 알고리즘 구현 기록
 | 제20형 | [후위식 계산](StarBreath_020.c) |
 | 제21형 | [스택을 이용한 미로 탐색 (DFS)](StarBreath_021.c) |
 | 제22형 | [선형 큐 (Linear Queue)](StarBreath_022.c) |
+| 제23형 | [원형 큐 (Circular Queue)](StarBreath_023.c) |
 
 ## 제6형: 연결 리스트 역순
 
